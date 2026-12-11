@@ -1,0 +1,88 @@
+/* =========================================================
+   YoLakshya Design Language System (DLS) — tokens
+   Derived from the "BrightPath AI" education branding:
+   deep midnight navy, steel blue, and a warm sunrise gold
+   (a doorway of light opening in the mountains).
+   ========================================================= */
+:root {
+  /* Brand palette (source swatches) */
+  --yl-ink: #0a1215;
+  --yl-navy: #0a2857;
+  --yl-steel: #254a72;
+  --yl-olive: #565141;
+  --yl-sand: #a38c65;
+  --yl-gold: #c8904b;
+  --yl-stone: #787467;
+  --yl-paper: #f9f9f8;
+
+  /* Derived scales */
+  --navy-900: #071a3b;
+  --navy-800: #0a2857;
+  --navy-700: #163a6a;
+  --navy-600: #254a72;
+  --navy-100: #e6ecf4;
+  --navy-50: #f1f5fa;
+
+  --gold-700: #9c6b2d;
+  --gold-600: #b57d38;
+  --gold-500: #c8904b;
+  --gold-300: #e3bd8a;
+  --gold-100: #f8ecda;
+  --gold-50: #fcf6ec;
+
+  /* Semantic */
+  --bg: #f9f9f8;
+  --surface: #ffffff;
+  --surface-2: #f3f2ef;
+  --border: #e5e3dc;
+  --border-strong: #d2cfc4;
+  --text: #0a1215;
+  --text-2: #4a4a42;
+  --text-3: #787467;
+  --primary: var(--navy-800);
+  --primary-hover: var(--navy-700);
+  --on-primary: #ffffff;
+  --accent: var(--gold-500);
+  --accent-hover: var(--gold-600);
+  --on-accent: #1a1005;
+  --success: #2f7d5b;
+  --success-bg: #e5f3ec;
+  --danger: #b4443a;
+  --danger-bg: #fbeae8;
+  --info: var(--navy-600);
+  --info-bg: var(--navy-50);
+  --warn-bg: var(--gold-50);
+
+  /* Type */
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-md: 1rem;
+  --fs-lg: 1.125rem;
+  --fs-xl: 1.375rem;
+  --fs-2xl: 1.75rem;
+  --fs-3xl: 2.25rem;
+  --fs-4xl: 3rem;
+
+  /* Space (4px grid) */
+  --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px; --sp-5: 20px;
+  --sp-6: 24px; --sp-8: 32px; --sp-10: 40px; --sp-12: 48px; --sp-16: 64px;
+
+  /* Radius */
+  --r-sm: 8px; --r-md: 12px; --r-lg: 16px; --r-xl: 24px; --r-pill: 999px;
+
+  /* Elevation */
+  --shadow-sm: 0 1px 2px rgba(10, 18, 21, 0.06);
+  --shadow-md: 0 4px 16px rgba(10, 40, 87, 0.08);
+  --shadow-lg: 0 16px 40px rgba(10, 40, 87, 0.16);
+  --glow-gold: 0 0 0 4px rgba(200, 144, 75, 0.22);
+
+  /* Motion */
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --dur: 160ms;
+
+  /* Layout */
+  --sidebar-w: 248px;
+  --topbar-h: 64px;
+}
